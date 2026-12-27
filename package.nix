@@ -21,8 +21,8 @@ in
 python3Packages.buildPythonPackage {
   pname = "ovirtsdk4";
   version = ("${src}/pyproject.toml" |> builtins.readFile |> fromTOML).project.version;
+
   pyproject = true;
-  __structuredAttrs = true;
 
   inherit src;
 
