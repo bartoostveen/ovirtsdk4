@@ -4,6 +4,7 @@
   nix-update-script,
   pkg-config,
   libxml2,
+  cacert,
 }:
 
 let
@@ -44,6 +45,7 @@ python3Packages.buildPythonPackage {
 
   nativeCheckInputs = [
     python3Packages.pytestCheckHook
+    cacert
   ];
 
   passthru.updateScript = nix-update-script { };
